@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
