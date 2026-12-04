@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0070-climbing-stairs) |
 | [0326-power-of-three](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -77,8 +78,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
