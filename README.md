@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -24,10 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Binary Search
 |  |
 | ------- |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Union-Find
 |  |
@@ -46,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0070-climbing-stairs) |
 | [0326-power-of-three](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -126,19 +130,34 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Simulation
 |  |
 | ------- |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+## Combinatorics
+|  |
+| ------- |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
+## Counting
+|  |
+| ------- |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
+## Prefix Sum
+|  |
+| ------- |
+| [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 <!---LeetCode Topics End-->
