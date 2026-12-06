@@ -27,11 +27,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Graph Theory
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Math
 |  |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
 | ------- |
@@ -79,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Recursion
 |  |
 | ------- |
