@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Euclidean Algorithm
 |  |
 | ------- |
