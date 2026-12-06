@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Hash Table
 |  |
@@ -43,11 +44,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0070-climbing-stairs) |
 | [0326-power-of-three](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0070-climbing-stairs) |
 | [0338-counting-bits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0338-counting-bits) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Memoization
 |  |
 | ------- |
@@ -115,4 +118,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1291-sequential-digits) |
+## Number Theory
+|  |
+| ------- |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 <!---LeetCode Topics End-->
