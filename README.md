@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
@@ -180,4 +182,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+## Segment Tree
+|  |
+| ------- |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
+## Ordered Set
+|  |
+| ------- |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 <!---LeetCode Topics End-->
