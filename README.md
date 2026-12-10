@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0079-word-search) |
 | [0087-scramble-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0091-decode-ways) |
+| [0093-restore-ip-addresses](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0093-restore-ip-addresses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0079-word-search) |
+| [0093-restore-ip-addresses](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0093-restore-ip-addresses) |
 ## Matrix
 |  |
 | ------- |
