@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0079-word-search) |
+| [0087-scramble-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0087-scramble-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0072-edit-distance) |
+| [0087-scramble-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0087-scramble-string) |
 | [0338-counting-bits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0338-counting-bits) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
