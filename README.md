@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0494-target-sum) |
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
 | [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
+| [0494-target-sum](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0494-target-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0093-restore-ip-addresses) |
 | [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
+| [0494-target-sum](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0494-target-sum) |
 ## Matrix
 |  |
 | ------- |
@@ -257,10 +260,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0494-target-sum) |
 ## Minimax
 |  |
 | ------- |
