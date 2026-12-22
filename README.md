@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
+| [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
+| [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0070-climbing-stairs) |
+| [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
 ## Linked List
 |  |
 | ------- |
@@ -112,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
 ## Tree
 |  |
 | ------- |
@@ -138,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
 | [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Recursion
 |  |
