@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
+| [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0070-climbing-stairs) |
 | [0326-power-of-three](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
+| [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
+| [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -141,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0326-power-of-three](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
+| [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -252,4 +256,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
