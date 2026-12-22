@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
+| [0514-freedom-trail](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0514-freedom-trail) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0486-predict-the-winner) |
 | [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
 | [0494-target-sum](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0494-target-sum) |
+| [0514-freedom-trail](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0514-freedom-trail) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
+| [0514-freedom-trail](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0514-freedom-trail) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
@@ -145,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0488-zuma-game](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0488-zuma-game) |
+| [0514-freedom-trail](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0514-freedom-trail) |
 | [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Recursion
 |  |
