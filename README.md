@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0093-restore-ip-addresses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0079-word-search) |
+| [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0091-decode-ways) |
 | [0338-counting-bits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0338-counting-bits) |
+| [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
@@ -153,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -224,4 +229,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0079-word-search) |
+## Trie
+|  |
+| ------- |
+| [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
 <!---LeetCode Topics End-->
