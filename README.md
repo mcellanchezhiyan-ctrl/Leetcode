@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0079-word-search) |
 | [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
+| [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [1331-rank-transform-of-an-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0091-decode-ways) |
 | [0338-counting-bits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0338-counting-bits) |
 | [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
+| [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0338-counting-bits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
+| [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Eulerian Circuit
 |  |
@@ -225,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0093-restore-ip-addresses) |
+| [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 ## Matrix
 |  |
 | ------- |
@@ -233,4 +237,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0472-concatenated-words](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0472-concatenated-words) |
+## Bitmask
+|  |
+| ------- |
+| [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 <!---LeetCode Topics End-->
