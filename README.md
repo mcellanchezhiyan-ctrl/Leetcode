@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k) |
 | [3524-find-x-value-of-array-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3524-find-x-value-of-array-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3524-find-x-value-of-array-i) |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Dynamic Programming
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3524-find-x-value-of-array-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Memoization
 |  |
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -160,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0514-freedom-trail](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0514-freedom-trail) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -187,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0342-power-of-four) |
 | [0473-matchsticks-to-square](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [0526-beautiful-arrangement](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/0526-beautiful-arrangement) |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Eulerian Circuit
 |  |
