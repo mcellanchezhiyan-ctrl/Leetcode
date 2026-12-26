@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2213-longest-substring-of-one-repeating-character](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3519-count-numbers-with-non-decreasing-digits) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3312-sorted-gcd-pair-queries](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 ## Binary Search
 |  |
 | ------- |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3524-find-x-value-of-array-i](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3524-find-x-value-of-array-i) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Memoization
 |  |
@@ -249,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/mcellanchezhiyan-ctrl/Leetcode/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 ## Sliding Window
 |  |
 | ------- |
